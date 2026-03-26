@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.I.T.D. | Modernización Legacy Industrializada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        mono: ['Courier New', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#030712',
+                            panel: '#111827',
+                            light: '#1F2937',
+                            primary: '#00D8FF', // Cyan
+                            secondary: '#3B82F6', // Blue
+                            accent: '#10B981', // Emerald
+                        }
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #030712;
+            color: #F9FAFB;
+        }
+        .glow-text {
+            text-shadow: 0 0 30px rgba(0, 216, 255, 0.4);
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        }
+        .code-window {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-primary selection:text-brand-dark">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 bg-brand-dark/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-8 h-8 rounded bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center font-display font-bold text-white">M</div>
+                    <span class="font-display font-bold text-xl tracking-wider text-white">M.I.T.D.</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#metodologia" class="text-gray-300 hover:text-brand-primary transition-colors text-sm font-medium">Metodología</a>
+                    <a href="#fases" class="text-gray-300 hover:text-brand-primary transition-colors text-sm font-medium">Fases</a>
+                    <a href="#roi" class="text-gray-300 hover:text-brand-primary transition-colors text-sm font-medium">Casos de Éxito</a>
+                    <a href="#seguridad" class="text-gray-300 hover:text-brand-primary transition-colors text-sm font-medium">Seguridad Zero Trust</a>
+                </div>
+                <div>
+                    <a href="#contacto" class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-medium rounded-full text-brand-dark bg-brand-primary hover:bg-cyan-300 transition-all shadow-[0_0_15px_rgba(0,216,255,0.3)] hover:shadow-[0_0_25px_rgba(0,216,255,0.5)]">
+                        Agendar Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-grid">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-brand-primary/20 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-panel border border-brand-primary/30 text-brand-primary text-sm font-medium mb-8">
+                <span class="w-2 h-2 rounded-full bg-brand-primary animate-pulse"></span>
+                Ecosistemas Natural/Adabas
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-display font-bold tracking-tight mb-6">
+                Modernización Legacy <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary glow-text">Industrializada</span>
+            </h1>
+            
+            <p class="mt-4 text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto font-light leading-relaxed border-l-4 border-brand-primary pl-6 text-left md:text-center md:border-l-0 md:pl-0">
+                <strong class="text-white font-semibold">M.I.T.D. no es solo un software;</strong> es una metodología de ingeniería inversa de la lógica de negocio, materializada en estructuras de datos accionables.
+            </p>
+
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#metodologia" class="px-8 py-4 rounded-full bg-brand-primary text-brand-dark font-semibold text-lg hover:bg-cyan-300 transition-all shadow-lg hover:shadow-cyan-500/25">
+                    Descubrir la Metodología
+                </a>
+                <a href="#contacto" class="px-8 py-4 rounded-full bg-brand-panel border border-gray-700 text-white font-semibold text-lg hover:border-brand-primary hover:bg-gray-800 transition-all">
+                    Hablar con un Experto
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem (El Laberinto) -->
+    <section id="metodologia" class="py-24 bg-brand-panel relative border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-display font-bold mb-6">El Laberinto de la <span class="text-brand-secondary">Opacidad Legacy</span></h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Los sistemas críticos operan sobre décadas de código heredado. Sin documentación actualizada y dependiendo del "conocimiento tribal", la refactorización se vuelve un riesgo inaceptable.
+                    </p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-red-500/10 flex items-center justify-center border border-red-500/20 mt-1">
+                                <i class="fa-solid fa-mask text-red-400 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-semibold text-white">Alias Restrictivos</h4>
+                                <p class="mt-1 text-gray-400">Uso extensivo de nombres técnicos (ej. <code>SINIES01</code>) que ocultan el verdadero impacto sobre las entidades de negocio.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-lg bg-orange-500/10 flex items-center justify-center border border-orange-500/20 mt-1">
+                                <i class="fa-solid fa-users-slash text-orange-400 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-semibold text-white">Dependencia Humana</h4>
+                                <p class="mt-1 text-gray-400">Análisis manuales heurísticos propensos al error y sujetos a la memoria de los programadores originales.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-brand-secondary/20 to-brand-primary/20 blur-3xl rounded-full"></div>
+                    <div class="relative bg-brand-dark border border-gray-800 rounded-2xl p-8 shadow-2xl">
+                        <h3 class="font-display text-2xl font-bold mb-4 border-b border-gray-800 pb-4">Nuestra Filosofía</h3>
+                        <p class="text-brand-primary text-xl font-medium mb-4">"Saneamiento antes que Inferencia"</p>
+                        <p class="text-gray-300 leading-relaxed">
+                            M.I.T.D. extrae la evidencia directa del código fuente, prescindiendo de supuestos. Transformamos el texto plano y opaco en un <strong>grafo relacional estructurado</strong>. Es el paso cero, ineludible, antes de cualquier migración a microservicios.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Phases (How it works) -->
+    <section id="fases" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-5xl font-display font-bold mb-6">El Proceso <span class="text-brand-primary">Determinístico</span></h2>
+                <p class="text-gray-400 text-lg">Del código fuente bruto a estructuras de datos listas para la toma de decisiones.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Fase 1 -->
+                <div class="bg-brand-panel border border-gray-800 rounded-2xl p-8 hover:border-brand-primary/50 transition-colors group">
+                    <div class="w-14 h-14 rounded-xl bg-brand-primary/10 flex items-center justify-center text-brand-primary text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-filter"></i>
+                    </div>
+                    <div class="text-brand-primary font-mono text-sm mb-2">FASE I</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Ingesta y Sanitización</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Limpieza automatizada mediante Regex. Eliminamos ruido y comentarios, operando sobre una versión "en memoria" normalizada.</p>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="bg-brand-panel border border-gray-800 rounded-2xl p-8 hover:border-brand-secondary/50 transition-colors group">
+                    <div class="w-14 h-14 rounded-xl bg-brand-secondary/10 flex items-center justify-center text-brand-secondary text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div class="text-brand-secondary font-mono text-sm mb-2">FASE II</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Resolución de Alias</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">El Diccionario Maestro traduce instantáneamente el alias técnico de 8 caracteres al nombre físico real de la entidad de negocio.</p>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="bg-brand-panel border border-gray-800 rounded-2xl p-8 hover:border-purple-500/50 transition-colors group">
+                    <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <div class="text-purple-400 font-mono text-sm mb-2">FASE III</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Inferencia CRUD</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">El algoritmo identifica de manera autónoma el par [VERBO] + [ENTIDAD], detectando lecturas y escrituras con precisión quirúrgica.</p>
+                </div>
+
+                <!-- Fase 4 -->
+                <div class="bg-brand-panel border border-gray-800 rounded-2xl p-8 hover:border-brand-accent/50 transition-colors group">
+                    <div class="w-14 h-14 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div class="text-brand-accent font-mono text-sm mb-2">FASE IV</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Persistencia Relacional</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">La inteligencia se consolida en PostgreSQL. Un modelo de dependencias accionable que garantiza la integridad referencial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Structure Example (The new core concept visualized) -->
+    <section class="py-24 bg-brand-dark relative border-y border-white/5 overflow-hidden">
+        <div class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-brand-secondary/10 blur-[100px] rounded-full pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="code-window bg-[#0d1117] rounded-xl border border-gray-700 overflow-hidden">
+                        <div class="flex items-center px-4 py-3 bg-[#161b22] border-b border-gray-700">
+                            <div class="flex space-x-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                            </div>
+                            <div class="ml-4 text-xs font-mono text-gray-400">trazabilidad_impacto.json</div>
+                        </div>
+                        <div class="p-6 overflow-x-auto text-sm font-mono leading-relaxed">
+<pre><span class="text-gray-300">{</span>
+  <span class="text-blue-400">"metadata"</span><span class="text-gray-300">: {</span>
+    <span class="text-blue-400">"id_ddm_codigo"</span><span class="text-gray-300">: </span><span class="text-green-400">"PAGOS"</span><span class="text-gray-300">,</span>
+    <span class="text-blue-400">"id_ddm_real"</span><span class="text-gray-300">: </span><span class="text-green-400">"PAGOS_PRODUCCION"</span><span class="text-gray-300">,</span>
+    <span class="text-blue-400">"total_campos"</span><span class="text-gray-300">: </span><span class="text-purple-400">281</span>
+  <span class="text-gray-300">},</span>
+  <span class="text-blue-400">"trazabilidad"</span><span class="text-gray-300">: {</span>
+    <span class="text-blue-400">"PAG-IMPORTE"</span><span class="text-gray-300">: [</span>
+      <span class="text-gray-300">{</span>
+        <span class="text-blue-400">"formato_primitivo"</span><span class="text-gray-300">: </span><span class="text-green-400">"N9,2"</span><span class="text-gray-300">,</span>
+        <span class="text-blue-400">"objeto"</span><span class="text-gray-300">: </span><span class="text-green-400">"PAG001.NSP"</span><span class="text-gray-300">,</span>
+        <span class="text-blue-400">"sentencia"</span><span class="text-gray-300">: </span><span class="text-green-400">"COMPUTE"</span><span class="text-gray-300">,</span>
+        <span class="text-blue-400">"codigo_fuente"</span><span class="text-gray-300">: </span><span class="text-green-400">"COMPUTE #VAL = PAG-IMPORTE * 1.21"</span>
+      <span class="text-gray-300">}</span>
+    <span class="text-gray-300">]</span>
+  <span class="text-gray-300">}</span>
+<span class="text-gray-300">}</span></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-display font-bold mb-6">Lógica de Negocio <br><span class="text-brand-primary">Materializada</span></h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Aquí es donde ocurre la magia. Dejamos de tratar al código como texto y lo convertimos en un activo consultable. 
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Ante un requerimiento de cambio (ej. expandir la variable importe), M.I.T.D. genera una estructura JSON estandarizada. Esto permite a los equipos de modernización saber exactamente <strong>dónde tocar, qué impacta y cómo probarlo</strong>, con un 100% de cobertura.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-brand-primary/20 flex items-center justify-center text-brand-primary">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <span class="text-white font-medium text-lg">Fin de los "Falsos Positivos"</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI & Value -->
+    <section id="roi" class="py-24 bg-brand-panel relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-16">Resultados a <span class="text-brand-accent">Escala Industrial</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-brand-dark rounded-2xl p-10 border border-gray-800">
+                    <div class="text-5xl font-display font-bold text-brand-primary mb-4 glow-text">80%</div>
+                    <div class="text-xl text-white font-medium mb-2">Reducción de Costos</div>
+                    <p class="text-gray-400">Frente a consultorías de relevamiento manual tradicional.</p>
+                </div>
+                <div class="bg-brand-dark rounded-2xl p-10 border border-gray-800 scale-105 shadow-2xl shadow-brand-accent/10 border-brand-accent/30 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-accent text-brand-dark text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Métrica Clave</div>
+                    <div class="text-5xl font-display font-bold text-brand-accent mb-4 glow-text">85%</div>
+                    <div class="text-xl text-white font-medium mb-2">Aceleración de Tiempos</div>
+                    <p class="text-gray-400">Saneamiento y mapeo de 4.5M de líneas en menos de 3 meses.</p>
+                </div>
+                <div class="bg-brand-dark rounded-2xl p-10 border border-gray-800">
+                    <div class="text-5xl font-display font-bold text-purple-400 mb-4 glow-text">100%</div>
+                    <div class="text-xl text-white font-medium mb-2">Trazabilidad</div>
+                    <p class="text-gray-400">Auditoría completa del impacto en bases de datos relacionales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security (Zero Trust) -->
+    <section id="seguridad" class="py-24 relative bg-brand-dark border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold mb-6">Arquitectura <span class="text-white border-b-4 border-red-500">Zero Trust</span></h2>
+                <p class="text-gray-400 text-lg">Protegemos su propiedad intelectual más crítica.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 text-2xl mb-6 border border-gray-700">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">Privacy by Design</h4>
+                    <p class="text-gray-400">Aislamiento total del dato sensible. La información transaccional nunca es registrada ni procesada por nuestro motor.</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 text-2xl mb-6 border border-gray-700">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">Air-Gapping Local</h4>
+                    <p class="text-gray-400">El procesamiento y la persistencia operan exclusivamente en instancias locales (Localhost). Cero exposición a internet.</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 text-2xl mb-6 border border-gray-700">
+                        <i class="fa-solid fa-cloud-bolt-slash"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">Ingeniería Offline</h4>
+                    <p class="text-gray-400">Sin APIs de terceros ni LLMs públicos. Su código legacy no alimenta modelos externos, garantizando la soberanía de sus reglas de negocio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact -->
+    <section id="contacto" class="py-24 relative bg-gradient-to-b from-brand-dark to-brand-panel">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-display font-bold mb-6">Asegure la transición de su Core</h2>
+            <p class="text-xl text-gray-400 mb-10">Reemplace la incertidumbre por evidencia directa materializada en datos.</p>
+            
+            <form class="max-w-md mx-auto space-y-4 mb-8">
+                <input type="email" placeholder="Correo corporativo" class="w-full px-5 py-4 bg-brand-dark border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary transition-colors">
+                <button type="button" class="w-full px-5 py-4 bg-brand-primary text-brand-dark font-bold rounded-lg hover:bg-cyan-300 transition-colors shadow-lg shadow-cyan-500/20">
+                    Solicitar Evaluación de Factibilidad
+                </button>
+            </form>
+            <p class="text-sm text-gray-500">comercial@mitd-software.com | +54 11 1234-5678</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-6 h-6 rounded bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center font-display font-bold text-white text-xs">M</div>
+                <span class="font-display font-bold text-gray-300">M.I.T.D. Software</span>
+            </div>
+            <p class="text-gray-500 text-sm">© 2026 M.I.T.D. Todos los derechos reservados.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="text-gray-500 hover:text-white transition-colors"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                <a href="#" class="text-gray-500 hover:text-white transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
